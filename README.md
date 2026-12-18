@@ -38,12 +38,6 @@ Ultrafile supports two transfer modes:
 | **P2P** | Sender ⟷ Receiver (direct) | Maximum speed and privacy, devices that can reach each other |
 | **Server** | Sender ⟶ Secure server ⟶ Receiver | Restrictive networks, firewalls, or when the other side is offline-adjacent |
 
-```
-        P2P                                  Server
-  ┌────────┐   encrypted   ┌──────────┐      ┌────────┐  encrypted  ┌────────┐  encrypted  ┌──────────┐
-  │ Sender │ ════════════► │ Receiver │      │ Sender │ ══════════► │ Server │ ══════════► │ Receiver │
-  └────────┘               └──────────┘      └────────┘             └────────┘             └──────────┘
-```
 
 ## 📦 Getting started
 
