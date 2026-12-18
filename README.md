@@ -1,6 +1,3 @@
-# ultrafile
-Transfer files ultra fast
-# Ultrafile
 <div align="center">
 
 # ⚡ Ultrafile
