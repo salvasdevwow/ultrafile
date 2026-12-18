@@ -27,7 +27,7 @@ No bloat, no accounts, no waiting around.
 - 🔗 **Peer-to-peer mode**: send directly between devices, no middleman
 - 🛡️ **Secure server mode**: reliable fallback when P2P isn't available (strict NAT, firewalls, etc.)
 - 🔐 **Encrypted by default**: all transfers are encrypted, in both modes
-- 🧩 **Simple to use**: send and receive with a single command
+- 🧩 **Simple to use**: send and receive without a single command
 
 ## 🧠 How it works
 
